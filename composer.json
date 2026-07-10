@@ -1,0 +1,33 @@
+{
+    "name": "hellojb/foxess-php",
+    "description": "PHP SDK for the FoxESS Cloud API with Laravel support",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "John Blackmore"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.6"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (^11.0)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hellojb\\Foxess\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hellojb\\Foxess\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable"
+}
